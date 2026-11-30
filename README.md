@@ -151,3 +151,5 @@
 **مسار الذكاء الاصطناعي في الفنون الرقمية (AI in Digital Arts)**
 
 *The Last Beam – A Small Dream, A Light of Hope.*
+لينك الدرايف للمشروع 
+https://drive.google.com/drive/folders/1Zctg8W4HMCOX2BcXAsScxnmYrMnWlmsH?usp=sharing
