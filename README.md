@@ -1,4 +1,3 @@
-# DIPE--final-project (The Last Beam)
 # 🎬 الشعاع الأخير | The Last Beam
 
 ### فيلم رسوم متحركة قصير – فريق SPARK AI
